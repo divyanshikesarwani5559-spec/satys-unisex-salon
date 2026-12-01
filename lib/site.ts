@@ -43,7 +43,7 @@ export const GALLERY: GalleryItem[] = [
     category: 'Bridal Makeup',
     href: 'https://www.instagram.com/satysunisexsalon_naini/reel/DR-jIHnk1I1',
   },
-    {
+  {
     type: 'reel',
     tall: true,
     src: '/images/reel-magenta.png',
@@ -54,7 +54,7 @@ export const GALLERY: GalleryItem[] = [
   },
   {
     type: 'photo',
-    src: 'https://i.ibb.co/MxVTr44H/bride.jpg',
+    src: '/images/gallery/bride-closeup.jpg',
     alt: 'Close-up of a bride with smoky plum eye makeup, nath and henna-adorned hands',
     title: 'Signature Smoky Bridal Eyes',
     category: 'Bridal Makeup',
@@ -63,7 +63,7 @@ export const GALLERY: GalleryItem[] = [
   {
     type: 'photo',
     tall: true,
-    src: 'https://i.ibb.co/pBV0qV6J/bride2.jpg',
+    src: '/images/gallery/bride-velvet.jpg',
     alt: 'Bride in a maroon velvet lehenga with chooda and kaleere, posing with a hand to her hair',
     title: 'Velvet Royale Bride',
     category: 'Bridal Makeup',
@@ -72,14 +72,6 @@ export const GALLERY: GalleryItem[] = [
   {
     type: 'photo',
     src: '/images/gallery/groom-styling.jpg',
-    alt: 'Groom in a red safa and ivory sherwani with a layered pearl necklace',
-    title: 'Regal Groom Styling',
-    category: 'Groom Styling',
-    href: SITE.instagramUrl,
-  },
-  {
-    type: 'photo',
-    src: 'https://i.ibb.co/8DMMn2mR/ipg-groom.jpg',
     alt: 'Groom styled in a tailored black tuxedo suit with satin lapels',
     title: 'Regal Groom Styling',
     category: 'Groom Styling',
@@ -96,7 +88,7 @@ export const GALLERY: GalleryItem[] = [
   {
     type: 'photo',
     tall: true,
-    src: 'https://i.ibb.co/BVkj1v7K/bride3.jpg',
+    src: '/images/gallery/bride-red-full.jpg',
     alt: 'Full-length bride in a red lehenga and veil against a carved wooden backdrop',
     title: 'Timeless Red Lehenga Look',
     category: 'Bridal Makeup',
@@ -104,7 +96,7 @@ export const GALLERY: GalleryItem[] = [
   },
   {
     type: 'photo',
-    src: 'https://i.ibb.co/CshN3MhQ/engagement2.jpg',
+    src: '/images/gallery/engagement-couple.jpg',
     alt: 'Engagement couple styled in ivory, posing before a pink floral wall',
     title: 'Engagement Couple Styling',
     category: 'Engagement Makeover',
@@ -129,7 +121,7 @@ export const GALLERY: GalleryItem[] = [
   },
   {
     type: 'photo',
-    src: 'https://i.ibb.co/V0QZdKpd/bridefront.jpg',
+    src: '/images/gallery/bride-kundan-pink.jpg',
     alt: 'Bride in a rani-pink lehenga with an emerald kundan necklace and maang tikka',
     title: 'Rani Pink Kundan Bride',
     category: 'Bridal Makeup',
@@ -146,7 +138,7 @@ export const GALLERY: GalleryItem[] = [
   {
     type: 'photo',
     tall: true,
-    src: 'https://i.ibb.co/TBVny1f4/bridefront2.jpg',
+    src: '/images/gallery/bride-heritage-lehenga.jpg',
     alt: 'Bride in a magenta and multicolour heritage lehenga inside the salon',
     title: 'Heritage Lehenga Bride',
     category: 'Bridal Makeup',
@@ -154,7 +146,7 @@ export const GALLERY: GalleryItem[] = [
   },
   {
     type: 'photo',
-    src: 'https://i.ibb.co/prbFZBkL/2hair.jpg',
+    src: '/images/gallery/silk-straight.jpg',
     alt: 'Long, glossy, straight brunette hair after a smoothening treatment',
     title: 'Glass-Silk Smoothening',
     category: 'Hair Treatment',
@@ -170,7 +162,7 @@ export const GALLERY: GalleryItem[] = [
   },
   {
     type: 'photo',
-    src: 'https://i.ibb.co/QvQsfDm9/bride4.jpg',
+    src: '/images/gallery/bride-mirror.jpg',
     alt: 'Bride in red reflected in a round mirror inside the salon',
     title: 'Mirror Moment Bride',
     category: 'Bridal Makeup',
