@@ -52,7 +52,7 @@ export function About() {
         <div className="relative">
           <div className="relative aspect-[4/5] overflow-hidden rounded-3xl border border-border">
             <Image
-             src="src="/images/download.jpg""
+             src="/images/download.jpg"
               alt="Styling stations inside Saty's Unisex Salon"
               fill
               sizes="(min-width: 1024px) 50vw, 100vw"
