@@ -6,7 +6,7 @@ export function Hero() {
   return (
     <section id="top" className="relative flex min-h-svh items-end overflow-hidden pb-20 pt-28 md:items-center md:pb-0">
       <Image
-        src="/images/new-hero-bride.png"
+        src="/images/new-hero.png"
         alt=""
         fill
         priority
