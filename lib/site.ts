@@ -46,7 +46,7 @@ export const GALLERY: GalleryItem[] = [
     {
     type: 'reel',
     tall: true,
-    src: '/images/reel-magenta.png',',
+    src: '/images/reel-magenta.png',
     alt: 'Bride in a magenta embroidered lehenga with kundan jewellery and shimmer eye makeup',
     title: 'Royal Magenta Bridal Look',
     category: 'Bridal Makeup',
