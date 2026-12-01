@@ -67,7 +67,7 @@ export function Hero() {
           <div className="overflow-hidden rounded-2xl border border-gold/40 bg-background/60 p-2 shadow-2xl backdrop-blur-md">
             <div className="relative aspect-[3/4] w-full overflow-hidden rounded-xl">
               <Image
-                src="/image/new-hero.png"
+                src="/images/new-hero.png"
                 alt="Bridal Makeover at Saty's Unisex Salon"
                 fill
                 priority
